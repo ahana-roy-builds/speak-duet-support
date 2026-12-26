@@ -5,15 +5,12 @@ TestFlight beta, published with GitHub Pages under Ahana's account.
 
 ## Site URLs
 
-Once GitHub Pages is enabled and its deployment completes:
+Production pages
 
 - Support: https://ahana-roy-builds.github.io/speak-duet-support/
 - Privacy: https://ahana-roy-builds.github.io/speak-duet-support/privacy.html
 
-The beta contact route is TestFlight → Speak Duet → Send Beta Feedback.
-A dedicated support alias or private contact form is still needed before the
-public App Store release. Personal email addresses and review-contact details
-are not included in these pages.
+Both pages include the public email address for customer support and privacy requests. TestFlight participants can also send feedback through TestFlight. Keep private App Review contact details out of this repository.
 
 ## Repository layout
 
@@ -22,6 +19,7 @@ index.html
 privacy.html
 assets/
   app-icon.png
+  riviera.jpg
   site.css
 .nojekyll
 ```

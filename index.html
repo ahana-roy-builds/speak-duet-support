@@ -3,84 +3,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Help with Speak Duet language setup, analytics choices, subscriptions, and the TestFlight beta.">
+  <meta name="description" content="Get help with Speak Duet for iPhone. Prepare offline translation, connect two phones, resume a conversation, manage a subscription or contact support.">
   <link rel="icon" href="assets/app-icon.png">
   <link rel="stylesheet" href="assets/site.css">
-  <title>Speak Duet Support</title>
+  <title>Speak Duet · Support for iPhone</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-row">
-      <a class="brand" href="index.html"><img src="assets/app-icon.png" width="44" height="44" alt=""><span>Speak Duet</span></a>
-      <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
-    </div>
-  </header>
+  <header class="site-header"><div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="assets/app-icon.png" width="44" height="44" alt=""><span>Speak Duet</span></a>
+    <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a><a href="#contact">Contact</a></nav>
+  </div></header>
   <main id="main" class="wrap">
-    <p class="eyebrow">TestFlight beta</p>
-    <h1>A little help with your next conversation.</h1>
-    <p class="lede">Speak Duet translates conversations on your iPhone. Prepare your languages before you need them, then keep talking with on-device translation.</p>
-
-    <section class="panel" aria-labelledby="start">
-      <h2 id="start">Get started</h2>
+    <div class="opening">
+      <p class="eyebrow">Speak Duet for iPhone</p>
+      <h1>How can we help?</h1>
+      <p class="lede">Get ready for your first conversation, use two iPhones or find help with your subscription.</p>
+      <nav aria-label="Jump to help"><a href="#start">Get started</a><a href="#pair">Connect Phones</a><a href="#pro">Billing</a><a href="#contact">Email support</a></nav>
+    </div>
+    <img class="panorama" src="assets/riviera.jpg" alt="Two people talking with the help of an iPhone at a seaside café." width="1600" height="686">
+    <section aria-labelledby="start">
+      <h2 id="start">Your first conversation</h2>
       <ol>
-        <li>Choose your default language and your conversation partner’s language during setup.</li>
-        <li>Connect to the internet and prepare the required language resources. You can also find these in <strong>Settings → Language Packs</strong>.</li>
-        <li>Allow microphone access when requested. Wait for the selected pair to report ready.</li>
-        <li>If setup shows <strong>Choose what you share</strong>, review your <a href="privacy.html#analytics">analytics choices</a> before tapping Finish.</li>
-        <li>Use <strong>Face to Face</strong> when sitting across from each other or <strong>Side by Side</strong> when looking at the screen together. Take turns speaking and pause briefly between phrases.</li>
+        <li>On an iPhone running iOS 26 or later, choose your language and your partner’s language. Stay online while the language packs download and approve any prompts from iOS.</li>
+        <li>Allow microphone access. You can choose either analytics option, both or neither. Tap <strong>Finish without sharing</strong> to turn both off.</li>
+        <li>Choose <strong>Face to Face</strong> if you’re sitting opposite each other, or <strong>Side by Side</strong> if you’re looking at the phone together.</li>
+        <li>Tap the microphone and take turns. Pause briefly after each thought. Tap the speaker next to a translation to hear it again.</li>
       </ol>
-      <p class="muted">Requires an iPhone running iOS 26 or later. Open Speak Duet in TestFlight to see the builds available to you. Language resources depend on Apple’s services and your device. If your language picker offers Hindi (Beta), it pairs with English.</p>
+      <p class="muted">To open Settings, pause the conversation and tap the three dots at the top of the screen.</p>
     </section>
-
-    <h2>Common questions</h2>
-    <details><summary>What do Basic Analytics and Advanced Analytics share?</summary>
-      <p>On <strong>Choose what you share</strong>, Basic Analytics starts selected and Advanced Analytics starts off.</p>
-      <ul>
-        <li><strong>Basic Analytics</strong> sends individual events to Google Analytics for Firebase to count actions such as opening a screen or starting a conversation. With Basic alone, the app asks Google’s SDK to keep storage of a persistent analytics ID off.</li>
-        <li><strong>Advanced Analytics</strong> uses an installation ID to group activity across sessions and can include language pairs and subscription outcomes. With both on, Basic events can also be linked to that installation.</li>
-      </ul>
-      <p>Choose either, both, or neither. Finish confirms your choices. Tap <strong>Finish without sharing</strong> to decline both in one step. The same app features are available with any choice. You can change the switches in <strong>Settings → Privacy &amp; Support</strong>.</p>
-      <p>Speak Duet’s analytics switches cover app usage sharing. Apple separately collects TestFlight usage and crash information and shares it with the developer. Read about <a href="privacy.html#analytics">Speak Duet’s optional usage sharing</a> and <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apple’s TestFlight privacy practices</a>.</p>
-    </details>
-    <details><summary>My analytics switches have different names. What happens if I update?</summary>
-      <p>Earlier builds label detailed sharing <strong>Share usage data</strong> or <strong>Share detailed analytics</strong>. It starts off. If you also see <strong>Share basic usage counts</strong> on Welcome, check its displayed setting before continuing. That switch controls daily totals sent to a Speak Duet counter hosted on Google Cloud.</p>
-      <p>If you already finished setup and update from those controls, the new Basic Analytics starts off and Advanced Analytics keeps your earlier detailed-sharing choice. Check both in <strong>Settings → Privacy &amp; Support</strong>.</p>
-    </details>
-    <details><summary>Can I translate without an internet connection?</summary>
-      <p>Yes, after the required language resources are installed and translation access is valid. Prepare and verify the selected language pair while online before traveling. Signing in, downloading resources, checking subscription renewals, and restoring purchases need a connection.</p>
-    </details>
-    <details><summary>How do I change my default language?</summary>
-      <p>Open <strong>Settings → Default language</strong>. Your default language is saved separately from the pair currently selected for a conversation.</p>
-    </details>
-    <details><summary>A language download is stalled or unavailable.</summary>
-      <p>Check your connection and available device storage, then reopen <strong>Settings → Language Packs</strong> and check the pair’s Listen and Translate readiness. Apple manages these resources. An unavailable resource can prevent that pair from working on your device.</p>
-    </details>
-    <details><summary>Do I need an account?</summary>
-      <p>No. You can translate and subscribe as a guest. Optional Apple or Google sign-in creates a Speak Duet account; it does not upload or synchronize conversation history or language settings.</p>
-    </details>
-    <details><summary>How do the trial and subscription work?</summary>
-      <p>When Speak Duet asks for translation access, choose <strong>Monthly</strong> or <strong>Annual</strong>, or restore an existing subscription. Monthly renews each month. Annual renews at the full yearly price. Both renew automatically unless canceled.</p>
-      <p>Before confirming, check Apple’s purchase sheet for your local price, billing period, and any free trial offered to your account for that plan. If a trial is offered, check its length and the renewal price.</p>
-      <p>Purchases made in the TestFlight beta use Apple’s sandbox and do not charge you. Test subscription periods are accelerated.</p>
-    </details>
-    <details><summary>How do I restore or cancel a subscription?</summary>
-      <p>In Speak Duet Settings, choose <strong>Restore purchases</strong> or <strong>Manage subscription</strong>. Restore using the Apple Account that made the purchase. This can be different from the account used to sign in to Speak Duet. Signing out, deleting your Speak Duet account, or uninstalling the app does not cancel Apple billing.</p>
-      <p>You can also <a href="https://support.apple.com/118428">manage or cancel your subscription through Apple</a>.</p>
-    </details>
-    <details><summary>My subscription renewed, but translation is locked.</summary>
-      <p>Connect to the internet, check that your iPhone’s date and time are correct, and choose <strong>Restore purchases</strong> in Settings. If Apple has not confirmed a new subscription period, reconnecting lets the app verify renewal. Existing saved text remains available when translation access ends.</p>
-    </details>
-    <details><summary>How do I delete my account or saved conversations?</summary>
-      <p>To delete your account, open <strong>Settings → Account → Delete account</strong> and confirm with the same Apple or Google account. You can choose to delete local text history at the same time. To delete only history, use <strong>Settings → Delete all history</strong>. Account deletion does not cancel your Apple subscription or delete your Apple or Google account.</p>
-    </details>
-
-    <section class="panel" aria-labelledby="contact">
-      <h2 id="contact">Contact us during the beta</h2>
-      <p>Open <strong>TestFlight</strong>, select <strong>Speak Duet</strong>, and choose <strong>Send Beta Feedback</strong> for help, privacy questions, or account-deletion assistance.</p>
-      <p>For a problem report, include the iPhone model, iOS version, app version, selected languages, and the steps that led to the problem. Please leave out private conversations, passwords, payment details, and screenshots containing personal information.</p>
+    <section aria-labelledby="travel">
+      <h2 id="travel">Translation and languages</h2>
+      <details><summary>Can I translate offline?</summary>
+        <p>Yes. Before you leave, open <strong>Settings → Language Packs</strong> while online. Check that listening, translation in both directions and playback are ready for your pair. You’ll need valid translation access. Downloads, signing in, restoring purchases and verifying a renewal need an internet connection.</p>
+      </details>
+      <details><summary>How do I change languages or finish a download?</summary>
+        <p>When you’re ready to start a conversation, tap a language at the top. Accept any download prompt. Set your usual language in <strong>Settings → Default language</strong>.</p>
+        <p>If a download stalls, check your internet connection and free space. Reopen <strong>Settings → Language Packs</strong> and verify the pair. Availability depends on the languages and iPhone. Some pairs require manual turns.</p>
+      </details>
+      <details><summary>Why did listening pause?</summary>
+        <p>Listening pauses after about 20 seconds of silence. Tap Play to continue. If speech isn’t picked up, pause other audio and check <strong>iPhone Settings → Privacy &amp; Security → Microphone → Speak Duet</strong>.</p>
+      </details>
+      <details><summary>How can I pick up a conversation later?</summary>
+        <p>Before you start, turn on <strong>Settings → Save history on this iPhone</strong>. To finish, pause and tap the red square twice. In <strong>History</strong>, tap a saved conversation, then tap Play to continue. If you reconnect two phones, only new turns are shared.</p>
+        <p>History is off by default. The app saves text and related details locally and never saves raw audio. You can clear saved text in <strong>Settings → Delete all history</strong>.</p>
+      </details>
     </section>
-    <p class="muted">Translations can contain mistakes. Check important details with the other person. Speak Duet is not an emergency service or a replacement for a qualified interpreter.</p>
+    <section aria-labelledby="pair">
+      <h2 id="pair">Connect Phones</h2>
+      <p>Use two nearby iPhones that support Wi-Fi Aware. Keep Wi-Fi on and prepare both languages on each device. The phones can connect directly without joining the same network. Only the person sending the invitation needs Pro.</p>
+      <details><summary>How do we start a conversation on two phones?</summary>
+        <ol>
+          <li>Open <strong>Connect Phones</strong> on both iPhones. Each person chooses their own language.</li>
+          <li>One person taps <strong>Invite a partner</strong>. The other taps <strong>Join a conversation</strong>.</li>
+          <li>For a first connection, choose <strong>Pair a new iPhone</strong> on the inviting phone. Select the nearby phone on the joining device and follow the pairing prompts. Check the PIN together.</li>
+          <li>The host checks the partner and languages, then taps <strong>Accept connection</strong>. Both people tap Play to start listening.</li>
+        </ol>
+        <p>Each phone receives the original text and translation. Your partner can keep a copy. <a href="privacy.html#conversations">Read about shared conversations</a>.</p>
+      </details>
+      <details><summary>We entered the PIN. Why are we still waiting?</summary>
+        <p>The PIN pairs the devices. The host must still accept the conversation in Speak Duet. Keep both apps open and the phones unlocked. If a phone is already paired, retry Invite and Join and select the existing phone. Check that the two selected languages are different.</p>
+        <p>If you still can’t connect, check that both phones have the latest version of Speak Duet. You can also use Face to Face on a single iPhone.</p>
+      </details>
+    </section>
+    <section aria-labelledby="pro">
+      <h2 id="pro">Subscriptions and billing</h2>
+      <details><summary>How does Speak Duet Pro work?</summary>
+        <p>You can try a first conversation with supported automatic language pairs. Pairs that require manual turns need Pro from the start. Pro includes unlimited conversations, offline translation with prepared languages and hosting on two compatible iPhones. The monthly and annual plans include the same features. Annual plans are billed once a year.</p>
+        <p>Apple’s purchase sheet shows your local price, billing period and any trial for which you’re eligible. If you start a free trial, your plan renews at the displayed price when the trial ends unless you cancel. Subscriptions renew automatically until canceled. To avoid a charge after a free trial, <a href="https://support.apple.com/en-us/118428">cancel at least 24 hours before it ends</a>.</p>
+      </details>
+      <details><summary>I already subscribed. How do I restore access?</summary>
+        <p>Connect to the internet and open <strong>Settings → Restore purchases</strong> in Speak Duet. Use the Apple Account that made the purchase. This may differ from your optional Speak Duet sign-in. If you recently renewed, check the subscription in iPhone Settings and try restoring again.</p>
+      </details>
+      <details><summary>How do I cancel or change my plan?</summary>
+        <p>Open <strong>iPhone Settings → your name → Subscriptions → Speak Duet</strong>. You can also <a href="https://support.apple.com/118428">follow Apple’s instructions</a>. Deleting the app, deleting your Speak Duet account or signing out does not cancel billing.</p>
+      </details>
+    </section>
+    <section aria-labelledby="data">
+      <h2 id="data">Accounts and privacy</h2>
+      <details><summary>Do I need a Speak Duet account? How do I delete one?</summary>
+        <p>You can use Speak Duet as a guest. Signing in with Apple or Google creates an optional account. It does not sync your conversations.</p>
+        <p>To delete it, choose <strong>Settings → Account → Delete account</strong> in Speak Duet and confirm with the same provider. You can erase your local history at the same time. Your Apple or Google account stays in place. For help, <a href="#contact">contact support</a>.</p>
+      </details>
+      <details><summary>What do Basic Analytics and Advanced Analytics share?</summary>
+        <p>On a fresh setup, Basic Analytics starts selected. It sends individual usage events to Google Analytics for Firebase. With Basic alone we ask the SDK to keep persistent analytics ID storage off. Advanced Analytics starts off. It can group events across sessions with an installation ID and include language pairs and subscription outcomes. With both enabled, Basic events can also be grouped.</p>
+        <p>Sharing begins after you confirm your choices at the end of setup. Both options exclude conversation text and audio. Change either under <strong>Settings → Privacy &amp; Support</strong> without losing features. <a href="privacy.html#analytics">See how sharing works, including for older versions</a>.</p>
+      </details>
+      <details><summary>What’s different if I installed through TestFlight?</summary>
+        <p>TestFlight purchases use Apple’s sandbox. Test subscriptions can renew faster and Apple does not charge you for those test purchases. Apple shares beta usage and crash information separately. <a href="privacy.html#beta">Read about TestFlight</a>.</p>
+      </details>
+    </section>
+    <section class="panel contact" aria-labelledby="contact">
+      <h2 id="contact">Contact support</h2>
+      <p>For help, privacy questions or account deletion, email Ahana Roy at <a href="mailto:ahana.roy996@gmail.com">ahana.roy996@gmail.com</a>.</p>
+      <p>For a technical issue, include your iPhone model, iOS version, app version and what happened. Leave out conversation text, recordings, passwords and payment details.</p>
+    </section>
+    <p class="muted">Translations can contain mistakes. Double-check important details with the other person. For emergencies or situations where accuracy is critical, seek qualified assistance.</p>
   </main>
   <footer class="site-footer"><div class="wrap"><p>Speak Duet · Provided by Ahana Roy</p><p><a href="privacy.html">Privacy policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard license agreement</a></p></div></footer>
 </body>

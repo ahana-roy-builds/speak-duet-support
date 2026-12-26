@@ -67,3 +67,63 @@ footer p { margin: 6px 0; }
   nav, .skip-link { display: none; }
   main { padding: 24px 0; }
 }
+
+/* The public help center and policy share the app’s navy and teal palette. */
+:root {
+  --background: #fffefa;
+  --surface: #eef5fb;
+  --text: #112d44;
+  --muted: #485c69;
+  --accent: #155398;
+  --border: #d8e1e6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f1e2c;
+    --surface: #1b3144;
+    --text: #f7fcff;
+    --muted: #c2d4df;
+    --accent: #92dcff;
+    --border: #394d60;
+  }
+}
+html { scroll-padding-top: 24px; }
+body { overflow-wrap: anywhere; }
+.wrap { width: min(100% - 48px, 850px); }
+.site-header { padding: 18px 0; }
+.brand { letter-spacing: -.045em; }
+.brand img { border-radius: 10px; }
+.header-row nav a { text-decoration: none; color: var(--muted); }
+.header-row nav a:hover, .header-row nav a[aria-current] { color: var(--accent); text-decoration: underline; }
+.opening { text-align: center; }
+.opening nav { margin: 24px 0 30px; gap: 12px 24px; justify-content: center; }
+.opening .lede { margin: 0 auto; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+h1 { font-size: clamp(2.55rem,6.2vw,4.5rem); letter-spacing: -.047em; line-height: 1.08; }
+h2 { font-size: clamp(1.6rem,3vw,2rem); letter-spacing: -.03em; line-height: 1.15; }
+.eyebrow { font-size: .82rem; }
+.panorama { width: 100%; height: auto; display: block; border-radius: 15px; }
+.contact a, .panel a { font-weight: 650; }
+.toc { list-style: none; width: 100%; columns: 2; padding: 0; }
+.toc li { break-inside: avoid; padding: 4px 0; margin: 0; }
+details { padding: 15px 0; }
+summary::marker { color: var(--accent); }
+details[open] summary { color: var(--accent); }
+details p, details li { color: var(--muted); }
+.legacy { border-top: 1px solid var(--border); margin-top: 22px; }
+@media (max-width: 610px) {
+  .wrap { width: min(100% - 36px, 850px); }
+  .brand { font-size: 1.03rem; gap: 7px; }
+  .header-row, nav { gap: 12px; }
+  .brand img { width: 33px; height: 33px; }
+  .header-row nav a { font-size: .9rem; }
+  .opening nav { display: grid; grid-template-columns: auto auto; }
+  .toc { columns: 1; }
+  main { padding: 34px 0; }
+  .panorama { aspect-ratio: 1.8; object-fit: cover; }
+}
+@media (max-width: 365px) {
+  .brand img { display: none; }
+  .header-row, .header-row nav { gap: 9px; }
+}
+@media print { .panorama { display:none; } }
